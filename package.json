@@ -1,0 +1,44 @@
+{
+  "name": "todoage",
+  "version": "0.1.0",
+  "description": "Scan your codebase for TODO/FIXME/HACK/XXX/BUG comments and use git blame to show how old each one is and who wrote it. Flags tech debt older than N days. CI-friendly, zero dependencies.",
+  "bin": {
+    "todoage": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "todo",
+    "fixme",
+    "hack",
+    "tech-debt",
+    "git",
+    "git-blame",
+    "code-comments",
+    "linter",
+    "ci",
+    "cli",
+    "devtools",
+    "static-analysis"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/todoage.git"
+  },
+  "homepage": "https://github.com/jjdoor/todoage#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/todoage/issues"
+  }
+}

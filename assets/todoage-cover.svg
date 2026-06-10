@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Menlo, 'SF Mono', 'DejaVu Sans Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1000" height="420" fill="url(#bg)"/>
+  <rect width="1000" height="420" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- faint grid -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="0" y1="150" x2="1000" y2="150"/>
+    <line x1="500" y1="160" x2="500" y2="350"/>
+  </g>
+
+  <!-- terminal dots -->
+  <g>
+    <circle cx="936" cy="34" r="6" fill="#f85149"/>
+    <circle cx="958" cy="34" r="6" fill="#d29922"/>
+    <circle cx="980" cy="34" r="6" fill="#3fb950"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="60" y="96" font-size="60" font-weight="700" letter-spacing="-1">
+    <tspan fill="#58a6ff">todo</tspan><tspan fill="#f85149">age</tspan>
+  </text>
+  <text x="63" y="132" font-size="20" fill="#8b949e">how old is your tech debt? blame every TODO by age &amp; author</text>
+
+  <!-- panel labels -->
+  <text x="60" y="180" font-size="15" fill="#6e7681">the TODO  ·  no idea how old</text>
+  <text x="940" y="180" font-size="15" fill="#3fb950" text-anchor="end">todoage  ·  age + author + stale flag</text>
+
+  <!-- LEFT panel: a buried TODO comment -->
+  <rect x="56" y="192" width="388" height="146" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <g font-size="13">
+    <text x="74" y="226" fill="#6e7681">function charge(amount) {</text>
+    <text x="92" y="252" fill="#8b949e">// <tspan fill="#d29922">TODO</tspan>: validate the amount</text>
+    <text x="92" y="278" fill="#6e7681">return gateway.pay(amount);</text>
+    <text x="74" y="304" fill="#6e7681">}</text>
+  </g>
+  <text x="250" y="328" font-size="12" fill="#6e7681" text-anchor="middle">how long has this been here?</text>
+
+  <!-- arrow -->
+  <text x="462" y="272" font-size="44" fill="#58a6ff" font-weight="700">→</text>
+
+  <!-- RIGHT panel: the blamed, aged table -->
+  <rect x="512" y="192" width="432" height="146" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <g font-size="14">
+    <!-- header -->
+    <text y="222">
+      <tspan x="532" fill="#6e7681">AGE</tspan>
+      <tspan x="600" fill="#6e7681">TAG</tspan>
+      <tspan x="682" fill="#6e7681">AUTHOR</tspan>
+      <tspan x="824" fill="#6e7681">TEXT</tspan>
+    </text>
+    <!-- stale row (red) -->
+    <text y="252">
+      <tspan x="532" fill="#f85149" font-weight="700">402d</tspan>
+      <tspan x="600" fill="#f85149">TODO</tspan>
+      <tspan x="682" fill="#f85149">alice</tspan>
+      <tspan x="824" fill="#f85149">validate amt</tspan>
+    </text>
+    <!-- stale row (red) -->
+    <text y="280">
+      <tspan x="532" fill="#f85149" font-weight="700">311d</tspan>
+      <tspan x="600" fill="#f85149">HACK</tspan>
+      <tspan x="682" fill="#f85149">bob</tspan>
+      <tspan x="824" fill="#f85149">upstream bug</tspan>
+    </text>
+    <!-- fresh row (green-ish) -->
+    <text y="308">
+      <tspan x="532" fill="#3fb950">9d</tspan>
+      <tspan x="600" fill="#8b949e">TODO</tspan>
+      <tspan x="682" fill="#8b949e">carol</tspan>
+      <tspan x="824" fill="#8b949e">empty state</tspan>
+    </text>
+  </g>
+  <text x="728" y="330" font-size="12" fill="#f85149" text-anchor="middle">2 older than 90d — fail the build</text>
+
+  <!-- install hint -->
+  <text x="60" y="384" font-size="17" fill="#58a6ff">$ npx todoage --fail-on-stale <tspan fill="#6e7681">·</tspan> pip install todoage</text>
+</svg>
